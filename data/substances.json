@@ -1,0 +1,200 @@
+[
+  {
+    "id": "glucose",
+    "names": ["Glucose", "D-Glucose", "Grape Sugar", "Dextrose"],
+    "formula": "C6H12O6",
+    "molar_mass": 180.16,
+    "density": 1.54,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "sodium_chloride",
+    "names": ["Sodium Chloride", "NaCl", "Salt"],
+    "formula": "NaCl",
+    "molar_mass": 58.44,
+    "density": 2.165,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 2
+  },
+  {
+    "id": "potassium_chloride",
+    "names": ["Potassium Chloride", "KCl"],
+    "formula": "KCl",
+    "molar_mass": 74.55,
+    "density": 1.984,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 2
+  },
+  {
+    "id": "calcium_chloride",
+    "names": ["Calcium Chloride", "CaCl2"],
+    "formula": "CaCl2",
+    "molar_mass": 110.98,
+    "density": 2.15,
+    "osmotic_coefficient": 0.92,
+    "vanthoff_factor": 3
+  },
+  {
+    "id": "magnesium_sulfate",
+    "names": ["Magnesium Sulfate", "MgSO4", "Epsom Salt"],
+    "formula": "MgSO4",
+    "molar_mass": 120.37,
+    "density": 2.66,
+    "osmotic_coefficient": 0.92,
+    "vanthoff_factor": 2
+  },
+  {
+    "id": "sodium_bicarbonate",
+    "names": ["Sodium Bicarbonate", "NaHCO3", "Baking Soda"],
+    "formula": "NaHCO3",
+    "molar_mass": 84.01,
+    "density": 2.20,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 2
+  },
+  {
+    "id": "urea",
+    "names": ["Urea", "Carbamide"],
+    "formula": "CH4N2O",
+    "molar_mass": 60.06,
+    "density": 1.32,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "creatinine",
+    "names": ["Creatinine", "C4H7N3O"],
+    "formula": "C4H7N3O",
+    "molar_mass": 113.12,
+    "density": null,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "lactate",
+    "names": ["Lactate", "Lactic Acid", "C3H6O3"],
+    "formula": "C3H6O3",
+    "molar_mass": 90.08,
+    "density": 1.21,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "ethanol",
+    "names": ["Ethanol", "Ethyl Alcohol", "C2H5OH"],
+    "formula": "C2H6O",
+    "molar_mass": 46.07,
+    "density": 0.789,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "mannitol",
+    "names": ["Mannitol", "C6H14O6"],
+    "formula": "C6H14O6",
+    "molar_mass": 182.17,
+    "density": 1.52,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "sodium_lactate",
+    "names": ["Sodium Lactate", "C3H5NaO3"],
+    "formula": "C3H5NaO3",
+    "molar_mass": 112.06,
+    "density": 1.33,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 2
+  },
+  {
+    "id": "potassium_phosphate",
+    "names": ["Potassium Phosphate", "K3PO4"],
+    "formula": "K3PO4",
+    "molar_mass": 212.27,
+    "density": 2.66,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 4
+  },
+  {
+    "id": "sodium_phosphate",
+    "names": ["Sodium Phosphate", "Na3PO4"],
+    "formula": "Na3PO4",
+    "molar_mass": 163.94,
+    "density": 1.70,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 4
+  },
+  {
+    "id": "sodium_acetate",
+    "names": ["Sodium Acetate", "NaC2H3O2"],
+    "formula": "C2H3NaO2",
+    "molar_mass": 82.03,
+    "density": 1.53,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 2
+  },
+  {
+    "id": "potassium_acetate",
+    "names": ["Potassium Acetate", "KC2H3O2"],
+    "formula": "C2H3KO2",
+    "molar_mass": 98.14,
+    "density": 1.57,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 2
+  },
+  {
+    "id": "magnesium_chloride",
+    "names": ["Magnesium Chloride", "MgCl2"],
+    "formula": "MgCl2",
+    "molar_mass": 95.21,
+    "density": 2.32,
+    "osmotic_coefficient": 0.92,
+    "vanthoff_factor": 3
+  },
+  {
+    "id": "calcium_gluconate",
+    "names": ["Calcium Gluconate", "C12H22CaO14"],
+    "formula": "C12H22CaO14",
+    "molar_mass": 430.37,
+    "density": null,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "sodium_citrate",
+    "names": ["Sodium Citrate", "C6H5Na3O7"],
+    "formula": "C6H5Na3O7",
+    "molar_mass": 258.07,
+    "density": 1.71,
+    "osmotic_coefficient": 0.93,
+    "vanthoff_factor": 3
+  },
+  {
+    "id": "uric_acid",
+    "names": ["Uric Acid"],
+    "formula": "C5H4N4O3",
+    "molar_mass": 168.11,
+    "density": null,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "cholesterol",
+    "names": ["Cholesterol"],
+    "formula": "C27H46O",
+    "molar_mass": 386.65,
+    "density": 1.05,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  },
+  {
+    "id": "bilirubin",
+    "names": ["Bilirubin", "C33H36N4O6", "Unconjugated Bilirubin"],
+    "formula": "C33H36N4O6",
+    "molar_mass": 584.66,
+    "density": null,
+    "osmotic_coefficient": 1.0,
+    "vanthoff_factor": 1
+  }
+]
